@@ -1,4 +1,4 @@
-[your name] @yourhandle
-X: @yourhandle | LinkedIn: /in/yourhandle | Discord: yourhandle#0000
+Margaret Wangui @margret255
+X: @marg0916 | LinkedIn: /in/wangui-margaret-1857762a7 | Discord: 8351300088
 
-"why I'm here ..."
+"I'm a software engineering learner transitioning into Bitcoin development, here to deepen my technical skill."
